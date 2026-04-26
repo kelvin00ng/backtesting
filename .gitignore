@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Data files (too large for git — share separately)
+data/*.parquet
+data/*.csv
+data/*.feather
+
+# Generated output
+output_sets/
+
+# Numba cache (compiled CUDA kernels)
+__numba_cache__/
+numba_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/

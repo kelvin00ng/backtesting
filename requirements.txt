@@ -1,0 +1,8 @@
+numpy
+pandas
+optuna
+pyarrow
+
+# GPU support (optional — only needed when device='gpu')
+# Requires an NVIDIA GPU with CUDA drivers installed.
+# numba
